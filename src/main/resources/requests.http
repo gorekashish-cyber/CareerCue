@@ -1,0 +1,12 @@
+POST http://localhost:8080/api/jobs
+Content-Type: application/json
+
+{
+  "companyName": "Google",
+  "role": "Backend Developer",
+  "location": "Bangalore",
+  "status": "Applied",
+  "applicationDate": "2026-08-14",
+  "jobUrl": "https://google.com",
+  "notes": "Test job"
+}
