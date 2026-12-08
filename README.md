@@ -287,12 +287,8 @@ The API was also manually verified for:
 
 ## Future Improvements
 
-Possible future additions include:
-
-* Frontend interface
-* Authentication and authorization
-* DTOs
-* Automated controller/service integration tests
-* Dashboard and application statistics
-* Search functionality
-* Deployment to a cloud platform
+- User authentication and authorization
+- DTO-based request and response handling
+- Automated controller and service integration tests
+- Advanced analytics and reporting
+- Production deployment and cloud hosting
