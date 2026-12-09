@@ -13,7 +13,7 @@ import org.springframework.data.domain.Pageable;
  * Supports CRUD operations, filtering, pagination, and sorting.
  */
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://jobtrack-frontend-ten.vercel.app"})
 @RequestMapping("/api/jobs")
 public class JobController {
 
